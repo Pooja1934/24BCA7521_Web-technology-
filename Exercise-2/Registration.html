@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Registration Form</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 260px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 20px;
+            border: 5px solid #eeeeee;
+        }
+
+        h3 {
+            text-align: center;
+        }
+
+        .input-box {
+            position: relative;
+            margin-bottom: 12px;
+        }
+
+        .input-box i {
+            position: absolute;
+            left: 8px;
+            top: 11px;
+            color: #333;
+        }
+
+        .input-box input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px 10px 10px 30px;
+            border: 1px solid #ccc;
+        }
+
+        .name {
+            display: flex;
+            gap: 10px;
+        }
+
+        .gender {
+            margin: 20px 0;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .options {
+            margin: 12px 0;
+            font-size: 13px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #eeeeee;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h3>Responsive Registration Form</h3>
+
+        <form>
+
+            <div class="input-box">
+                <i class="fa fa-envelope"></i>
+                <input type="email" placeholder="Email">
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Password">
+            </div>
+
+            <div class="input-box">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Re-type Password">
+            </div>
+
+            <div class="name">
+
+                <div class="input-box">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="First Name">
+                </div>
+
+                <div class="input-box">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="Last Name">
+                </div>
+
+            </div>
+
+            <div class="gender">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+            <select>
+                <option>Select a country</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+            </select>
+
+            <div class="options">
+                <input type="checkbox">
+                I agree with terms and conditions
+            </div>
+
+            <div class="options">
+                <input type="checkbox">
+                I want to receive the newsletter
+            </div>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
